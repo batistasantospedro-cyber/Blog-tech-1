@@ -1,5 +1,5 @@
 header {
-    background-color:#183C63;
+    background-color: #183C63;
     color: #FFFFFF;
     text-align: center;
     max-width: 800px;
@@ -16,6 +16,11 @@ main {
 }
 
 img {
-    width: 280px;
-    height: 280px;
+    display: block;
+    margin: 0 auto;
+    width: 250px;                  
+    height: 300px;
+    border: 4px solid #000000; 
 }
+
+
